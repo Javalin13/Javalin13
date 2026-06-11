@@ -1,16 +1,36 @@
-## Hi there 👋
+# John Dough
 
-<!--
-**Javalin13/Javalin13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of ARC
 
-Here are some ideas to get you started:
+Designing systems that learn, evolve, and compound over time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+🚖 FleetConnect
+AI-powered fleet operations platform
+
+🌍 Earth
+Autonomous commerce ecosystem
+
+👨‍👩‍👧 FamilieKompas
+Human-first family support platform
+
+🧠 Ryzen
+Executive cognitive infrastructure
+
+⚙️ Hermes
+Operational intelligence and automation layer
+
+## Focus
+
+- AI Systems
+- SaaS Architecture
+- Automation
+- Cognitive Ecosystems
+- Operational Intelligence
+
+## Building
+
+Vision • Architecture • Systems • Execution
+
+X: https://x.com/ArcFounderJohnD
