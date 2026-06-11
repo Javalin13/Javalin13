@@ -2,35 +2,17 @@
 
 Founder of ARC
 
-Designing systems that learn, evolve, and compound over time.
+Designing adaptive systems that learn, evolve, and compound over time.
 
-## Current Projects
+Building:
 
 🚖 FleetConnect
-AI-powered fleet operations platform
-
 🌍 Earth
-Autonomous commerce ecosystem
-
 👨‍👩‍👧 FamilieKompas
-Human-first family support platform
-
 🧠 Ryzen
-Executive cognitive infrastructure
-
 ⚙️ Hermes
-Operational intelligence and automation layer
 
-## Focus
+Focus:
+AI • Architecture • Automation • Systems • Execution
 
-- AI Systems
-- SaaS Architecture
-- Automation
-- Cognitive Ecosystems
-- Operational Intelligence
-
-## Building
-
-Vision • Architecture • Systems • Execution
-
-X: https://x.com/ArcFounderJohnD
+> Build once. Compound forever.
